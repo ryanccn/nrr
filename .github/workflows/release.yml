@@ -68,7 +68,7 @@ jobs:
           persist-credentials: false
 
       - name: Install git-cliff
-        uses: taiki-e/install-action@43dc658ea8a4fa76c68a84c0acd17c34169b6e2a # ratchet:taiki-e/install-action@v2.90.12
+        uses: taiki-e/install-action@b581dad4aab2de49d9f6c9a8dfadeeef765c8960 # ratchet:taiki-e/install-action@v2.90.13
         with:
           tool: git-cliff
 
